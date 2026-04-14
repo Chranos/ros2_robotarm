@@ -1,0 +1,1 @@
+/home/ros2_ws/src/build/fairino_msgs/rosidl_generator_c/fairino_msgs/msg/detail/robot_nonrt_state__struct.h

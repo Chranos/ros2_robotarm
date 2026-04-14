@@ -1,0 +1,64 @@
+[0.009s] Invoking command in '/home/ros2_ws/src/build/fairino_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_msgs -DCMAKE_INSTALL_PREFIX=/home/ros2_ws/src/install/fairino_msgs
+[0.020s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.099s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.105s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.106s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.124s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.289s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.421s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.569s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.588s] -- Found PythonInterp: /root/anaconda3/bin/python3 (found suitable version "3.11.5", minimum required is "3.6") 
+[0.595s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.618s] -- Found PythonLibs: /root/anaconda3/lib/libpython3.11.so (found suitable version "3.11.5", minimum required is "3.5") 
+[0.618s] -- Using PYTHON_EXECUTABLE: /root/anaconda3/bin/python3
+[0.618s] -- Using PYTHON_INCLUDE_DIRS: /root/anaconda3/include/python3.11
+[0.618s] -- Using PYTHON_LIBRARIES: /root/anaconda3/lib/libpython3.11.so
+[0.630s] -- Found PythonExtra: .so  
+[0.706s] -- Using numpy include directory: /root/anaconda3/lib/python3.11/site-packages/numpy/core/include
+[0.725s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.755s] -- Added test 'lint_cmake' to check CMake code style
+[0.756s] -- Added test 'xmllint' to check XML markup files
+[0.758s] -- Configuring done
+[0.772s] -- Generating done
+[0.777s] -- Build files have been written to: /home/ros2_ws/src/build/fairino_msgs
+[0.779s] Invoked command in '/home/ros2_ws/src/build/fairino_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_msgs -DCMAKE_INSTALL_PREFIX=/home/ros2_ws/src/install/fairino_msgs
+[0.780s] Invoking command in '/home/ros2_ws/src/build/fairino_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/ros2_ws/src/build/fairino_msgs -- -j24 -l24
+[0.816s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.827s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.834s] [  4%] Built target ament_cmake_python_copy_fairino_msgs
+[0.849s] Traceback (most recent call last):
+[0.849s]   File "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 8, in <module>
+[0.849s]     from rosidl_generator_c import generate_c
+[0.849s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_c/__init__.py", line 15, in <module>
+[0.849s]     from rosidl_cmake import convert_camel_case_to_lower_case_underscore
+[0.849s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 24, in <module>
+[0.849s]     from rosidl_parser.parser import parse_idl_file
+[0.849s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 20, in <module>
+[0.849s]     from lark import Lark
+[0.849s] ModuleNotFoundError: No module named 'lark'
+[0.852s] gmake[2]: *** [CMakeFiles/fairino_msgs__rosidl_generator_c.dir/build.make:89: rosidl_generator_c/fairino_msgs/srv/remote_cmd_interface.h] Error 1
+[0.852s] gmake[1]: *** [CMakeFiles/Makefile2:212: CMakeFiles/fairino_msgs__rosidl_generator_c.dir/all] Error 2
+[0.852s] gmake[1]: *** Waiting for unfinished jobs....
+[0.855s] Traceback (most recent call last):
+[0.855s]   File "/opt/ros/humble/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 8, in <module>
+[0.855s]     from rosidl_generator_cpp import generate_cpp
+[0.855s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_cpp/__init__.py", line 17, in <module>
+[0.855s]     from rosidl_cmake import generate_files
+[0.855s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 24, in <module>
+[0.855s]     from rosidl_parser.parser import parse_idl_file
+[0.855s]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_parser/parser.py", line 20, in <module>
+[0.855s]     from lark import Lark
+[0.855s] ModuleNotFoundError: No module named 'lark'
+[0.858s] gmake[2]: *** [CMakeFiles/fairino_msgs__cpp.dir/build.make:105: rosidl_generator_cpp/fairino_msgs/srv/remote_cmd_interface.hpp] Error 1
+[0.858s] gmake[1]: *** [CMakeFiles/Makefile2:317: CMakeFiles/fairino_msgs__cpp.dir/all] Error 2
+[0.932s] running egg_info
+[0.932s] creating fairino_msgs.egg-info
+[0.939s] writing fairino_msgs.egg-info/PKG-INFO
+[0.939s] writing dependency_links to fairino_msgs.egg-info/dependency_links.txt
+[0.939s] writing top-level names to fairino_msgs.egg-info/top_level.txt
+[0.939s] writing manifest file 'fairino_msgs.egg-info/SOURCES.txt'
+[0.961s] reading manifest file 'fairino_msgs.egg-info/SOURCES.txt'
+[0.961s] writing manifest file 'fairino_msgs.egg-info/SOURCES.txt'
+[0.979s] [  4%] Built target ament_cmake_python_build_fairino_msgs_egg
+[0.980s] gmake: *** [Makefile:146: all] Error 2
+[0.981s] Invoked command in '/home/ros2_ws/src/build/fairino_msgs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/ros2_ws/src/build/fairino_msgs -- -j24 -l24

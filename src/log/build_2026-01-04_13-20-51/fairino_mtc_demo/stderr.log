@@ -1,0 +1,21 @@
+[33mCMake Warning at CMakeLists.txt:13 (add_executable):
+  Cannot generate a safe runtime search path for target mtc_node because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libcurl.so.4] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /root/anaconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /root/anaconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+[0m
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_mtc_demo/src/mtc_node.cpp:[m[K In member function ‘[01m[Kmoveit::task_constructor::Task MTCTaskNode::_createTask()[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_mtc_demo/src/mtc_node.cpp:112:15:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kcurrent_state_ptr[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  112 |   mtc::Stage* [01;35m[Kcurrent_state_ptr[m[K = nullptr;
+      |               [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_mtc_demo/src/mtc_node.cpp:[m[K In member function ‘[01m[Kmoveit::task_constructor::Task MTCTaskNode::_createReverseTask()[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_mtc_demo/src/mtc_node.cpp:273:15:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kcurrent_state_ptr[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  273 |   mtc::Stage* [01;35m[Kcurrent_state_ptr[m[K = nullptr;
+      |               [01;35m[K^~~~~~~~~~~~~~~~~[m[K

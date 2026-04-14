@@ -1,0 +1,185 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found fairino_msgs: 0.0.0 (/home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+-- Found hardware_interface: 2.53.0 (/home/ros2_control_ws/install/hardware_interface/share/hardware_interface/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/include/;/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ros2_ws/src/build/fairino_hardware
+[ 33%] [32mBuilding CXX object CMakeFiles/ros2_cmd_server.dir/src/command_server.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/ros2_cmd_server.dir/src/command_server_node.cpp.o[0m
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:108:71:[m[K [01;35m[Kwarning: [m[Kbackslash and newline separated by space
+  108 |         const std::shared_ptr<remote_cmd_server_srv_msg::Request> req,\
+      |                                                                        
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:429:5:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K-Wcomment[m[K]
+  429 |     [01;35m[K/[m[K/RCLCPP_INFO(rclcpp::get_logger(LOGGER_NAME),"settoolcoord:%d,%f,%f,%f,%f,%f,%f,%d,%d",\
+      |     [01;35m[K^[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1912:51:[m[K [01;35m[Kwarning: [m[Kbackslash and newline separated by space
+ 1912 |                 std::to_string(pos.rpy.ry) + "," +\
+      |                                                    
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::defJntPosition(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:239:16:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  239 |         if([01;35m[Kidx > _cmd_jnt_pos_list.size()+1[m[K || idx <= 0){//如果大于当前容器最大值+1,那么要报错,因为序列容器中间无法留空
+      |            [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:242:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  242 |         }else if([01;35m[Kidx <= _cmd_jnt_pos_list.size()[m[K){//如果是小于等于当前的容量,那么就是点位信息覆盖
+      |                  [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:247:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  247 |         }else if([01;35m[Kidx == _cmd_jnt_pos_list.size()+1[m[K){//添加元素
+      |                  [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::defCartPosition(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:290:16:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  290 |         if([01;35m[Kidx > _cmd_cart_pos_list.size()+1[m[K || idx <= 0){//如果大于当前容器最大值+1,那么要报错,因为序列容器中间无法留空
+      |            [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:293:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  293 |         }else if([01;35m[Kidx <= _cmd_cart_pos_list.size()[m[K){//如果是小于等于当前的容量,那么就是点位信息覆盖
+      |                  [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:301:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  301 |         }else if([01;35m[Kidx == _cmd_cart_pos_list.size()+1[m[K){//添加元素
+      |                  [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::getVariable(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:332:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  332 |             if([01;35m[Kidx <= _cmd_jnt_pos_list.size()[m[K && idx > 0){
+      |                [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:346:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  346 |                 if([01;35m[Kidx <= _cmd_cart_pos_list.size()[m[K && idx > 0){
+      |                    [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::MoveJ(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1089:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1089 |         if([01;35m[Kindex > _cmd_jnt_pos_list.size()[m[K){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1100:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1100 |         if([01;35m[Kindex > _cmd_cart_pos_list.size()[m[K){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::MoveL(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1174:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1174 |         if([01;35m[Kindex > _cmd_jnt_pos_list.size()[m[K){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1185:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1185 |         if([01;35m[Kindex > _cmd_cart_pos_list.size()[m[K){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::MoveC(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1263:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1263 |         if([01;35m[Kindex > _cmd_jnt_pos_list.size()[m[K || index2 > _cmd_jnt_pos_list.size()){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1263:55:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1263 |         if(index > _cmd_jnt_pos_list.size() || [01;35m[Kindex2 > _cmd_jnt_pos_list.size()[m[K){
+      |                                                [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1279:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1279 |         if([01;35m[Kindex > _cmd_cart_pos_list.size()[m[K || index2 > _cmd_cart_pos_list.size()){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1279:56:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1279 |         if(index > _cmd_cart_pos_list.size() || [01;35m[Kindex2 > _cmd_cart_pos_list.size()[m[K){
+      |                                                 [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1238:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksearch[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1238 |     uint8_t [01;35m[Ksearch[m[K = this->get_parameter("MoveL_search").as_int();
+      |             [01;35m[K^~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::Circle(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1317:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1317 | std::string robot_command_thread::Circle([01;35m[Kstd::string para[m[K){
+      |                                          [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::SplinePTP(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1359:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<JointPos>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1359 |         if([01;35m[Kindex > _cmd_jnt_pos_list.size()[m[K){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::NewSplinePoint(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1447:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<DescPose>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1447 |         if([01;35m[Kindex > _cmd_cart_pos_list.size()[m[K){
+      |            [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::PointsOffsetDisable(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1528:67:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1528 | std::string robot_command_thread::PointsOffsetDisable([01;35m[Kstd::string para[m[K){
+      |                                                       [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::ScriptStart(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1710:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1710 | std::string robot_command_thread::ScriptStart([01;35m[Kstd::string para[m[K){
+      |                                               [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::ScriptStop(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1719:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1719 | std::string robot_command_thread::ScriptStop([01;35m[Kstd::string para[m[K){
+      |                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::ScriptPause(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1729:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1729 | std::string robot_command_thread::ScriptPause([01;35m[Kstd::string para[m[K){
+      |                                               [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::ScriptResume(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1739:60:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1739 | std::string robot_command_thread::ScriptResume([01;35m[Kstd::string para[m[K){
+      |                                                [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::GetDHCompensation(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1767:65:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1767 | std::string robot_command_thread::GetDHCompensation([01;35m[Kstd::string para[m[K){
+      |                                                     [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::TractorHoming(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1796:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1796 | std::string robot_command_thread::TractorHoming([01;35m[Kstd::string para[m[K){
+      |                                                 [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::TractorStop(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1839:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1839 | std::string robot_command_thread::TractorStop([01;35m[Kstd::string para[m[K){
+      |                                               [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::MoveTrajectoryJ(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1888:63:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1888 | std::string robot_command_thread::MoveTrajectoryJ([01;35m[Kstd::string para[m[K){
+      |                                                   [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::GetTrajectoryPointNum(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1924:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1924 | std::string robot_command_thread::GetTrajectoryPointNum([01;35m[Kstd::string para[m[K){
+      |                                                         [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::GetLuaList(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:1990:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpara[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+ 1990 | std::string robot_command_thread::GetLuaList([01;35m[Kstd::string para[m[K){
+      |                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kvoid robot_recv_thread::_state_recv_callback()[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:2204:14:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Krecv_buff[m[K’ [[01;35m[K-Wvla[m[K]
+ 2204 |         char [01;35m[Krecv_buff[m[K[ctrl_state_future_recv] = {0};
+      |              [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:2194:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstate_data_store[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 2194 |     _CTRL_STATE [01;35m[Kstate_data_store[m[K;
+      |                 [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:2200:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kchecksum_ptr[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 2200 |     uint8_t* [01;35m[Kchecksum_ptr[m[K;
+      |              [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:2201:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kchecksum[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+ 2201 |     uint16_t [01;35m[Kchecksum[m[K = 0;
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:[m[K In member function ‘[01m[Kstd::string robot_command_thread::getVariable(std::string)[m[K’:
+[01m[K/home/ros2_ws/src/frcobot_ros2-3.0.0_RobotV3.7.7/fairino_hardware/src/command_server.cpp:364:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+  364 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[100%] [32m[1mLinking CXX executable ros2_cmd_server[0m
+[100%] Built target ros2_cmd_server
+-- Install configuration: "Debug"
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/lib/fairino_hardware/ros2_cmd_server
+-- Set runtime path of "/home/ros2_ws/src/install/fairino_hardware/lib/fairino_hardware/ros2_cmd_server" to ""
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/ament_index/resource_index/package_run_dependencies/fairino_hardware
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/ament_index/resource_index/parent_prefix_path/fairino_hardware
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/environment/ament_prefix_path.sh
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/environment/ament_prefix_path.dsv
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/environment/path.sh
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/environment/path.dsv
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/local_setup.bash
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/local_setup.sh
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/local_setup.zsh
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/local_setup.dsv
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/package.dsv
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/ament_index/resource_index/packages/fairino_hardware
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/cmake/fairino_hardwareConfig.cmake
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/cmake/fairino_hardwareConfig-version.cmake
+-- Installing: /home/ros2_ws/src/install/fairino_hardware/share/fairino_hardware/package.xml

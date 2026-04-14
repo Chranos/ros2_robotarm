@@ -1,0 +1,13 @@
+[0.000000] (-) TimerEvent: {}
+[0.000207] (-) JobUnselected: {'identifier': 'fairino10_v6_moveit2_config'}
+[0.000232] (-) JobUnselected: {'identifier': 'fairino16_v6_moveit2_config'}
+[0.000305] (-) JobUnselected: {'identifier': 'fairino20_v6_moveit2_config'}
+[0.000321] (-) JobUnselected: {'identifier': 'fairino30_v6_moveit2_config'}
+[0.000335] (-) JobUnselected: {'identifier': 'fairino3_v6_moveit2_config'}
+[0.000348] (-) JobUnselected: {'identifier': 'fairino3mt_v6_moveit2_config'}
+[0.000362] (-) JobUnselected: {'identifier': 'fairino5_v6_moveit2_config'}
+[0.000375] (-) JobUnselected: {'identifier': 'fairino_description'}
+[0.000388] (-) JobUnselected: {'identifier': 'fairino_hardware'}
+[0.000401] (-) JobUnselected: {'identifier': 'fairino_msgs'}
+[0.000414] (-) JobUnselected: {'identifier': 'fairino_mtc_demo'}
+[0.000428] (-) EventReactorShutdown: {}

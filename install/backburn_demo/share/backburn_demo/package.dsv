@@ -1,0 +1,8 @@
+source;share/backburn_demo/hook/cmake_prefix_path.ps1
+source;share/backburn_demo/hook/cmake_prefix_path.dsv
+source;share/backburn_demo/hook/cmake_prefix_path.sh
+source;share/backburn_demo/local_setup.bash
+source;share/backburn_demo/local_setup.dsv
+source;share/backburn_demo/local_setup.ps1
+source;share/backburn_demo/local_setup.sh
+source;share/backburn_demo/local_setup.zsh

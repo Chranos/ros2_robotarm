@@ -1,0 +1,1 @@
+/home/ros2_ws/src/build/fairino_msgs/rosidl_generator_py/fairino_msgs/msg/__init__.py

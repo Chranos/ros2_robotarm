@@ -1,0 +1,65 @@
+[0.017s] Invoking command in '/home/ros2_ws/build/backburn_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/ros2_ws/src/backburn_demo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ros2_ws/install/backburn_demo
+[0.110s] -- The C compiler identification is GNU 11.4.0
+[0.147s] -- The CXX compiler identification is GNU 11.4.0
+[0.157s] -- Detecting C compiler ABI info
+[0.214s] -- Detecting C compiler ABI info - done
+[0.218s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.218s] -- Detecting C compile features
+[0.218s] -- Detecting C compile features - done
+[0.221s] -- Detecting CXX compiler ABI info
+[0.277s] -- Detecting CXX compiler ABI info - done
+[0.281s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.281s] -- Detecting CXX compile features
+[0.281s] -- Detecting CXX compile features - done
+[0.289s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.566s] -- Found Python3: /root/anaconda3/bin/python3 (found version "3.11.5") found components: Interpreter 
+[0.611s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.814s] -- Configuring done
+[0.816s] -- Generating done
+[0.816s] -- Build files have been written to: /home/ros2_ws/build/backburn_demo
+[0.818s] Invoked command in '/home/ros2_ws/build/backburn_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/ros2_ws/src/backburn_demo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ros2_ws/install/backburn_demo
+[0.820s] Invoking command in '/home/ros2_ws/build/backburn_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/ros2_ws/build/backburn_demo -- -j24 -l24
+[0.874s] Built target ament_cmake_python_symlink_backburn_demo
+[1.146s] running egg_info
+[1.146s] creating backburn_demo.egg-info
+[1.154s] writing backburn_demo.egg-info/PKG-INFO
+[1.154s] writing dependency_links to backburn_demo.egg-info/dependency_links.txt
+[1.154s] writing top-level names to backburn_demo.egg-info/top_level.txt
+[1.154s] writing manifest file 'backburn_demo.egg-info/SOURCES.txt'
+[1.180s] reading manifest file 'backburn_demo.egg-info/SOURCES.txt'
+[1.180s] writing manifest file 'backburn_demo.egg-info/SOURCES.txt'
+[1.199s] Built target ament_cmake_python_build_backburn_demo_egg
+[1.207s] Invoked command in '/home/ros2_ws/build/backburn_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/ros2_ws/build/backburn_demo -- -j24 -l24
+[1.216s] Invoking command in '/home/ros2_ws/build/backburn_demo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/ros2_ws/build/backburn_demo
+[1.223s] -- Install configuration: ""
+[1.223s] -- Execute custom install script
+[1.223s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/environment/pythonpath.sh
+[1.230s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/environment/pythonpath.dsv
+[1.236s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo-0.0.1-py3.11.egg-info/PKG-INFO
+[1.242s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo-0.0.1-py3.11.egg-info/SOURCES.txt
+[1.248s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo-0.0.1-py3.11.egg-info/dependency_links.txt
+[1.253s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo-0.0.1-py3.11.egg-info/top_level.txt
+[1.261s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo/__init__.py
+[1.267s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo/backburn_node.py
+[1.273s] -- Symlinking: /home/ros2_ws/install/backburn_demo/lib/backburn_demo/backburn_node.py
+[1.278s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/launch/backburn_sim.launch.py
+[1.285s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/config/backburn.rviz
+[1.291s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/ament_index/resource_index/package_run_dependencies/backburn_demo
+[1.297s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/ament_index/resource_index/parent_prefix_path/backburn_demo
+[1.302s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/environment/ament_prefix_path.sh
+[1.310s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/environment/ament_prefix_path.dsv
+[1.316s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/environment/path.sh
+[1.321s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/environment/path.dsv
+[1.327s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/local_setup.bash
+[1.334s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/local_setup.sh
+[1.339s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/local_setup.zsh
+[1.345s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/local_setup.dsv
+[1.351s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/package.dsv
+[1.358s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/ament_index/resource_index/packages/backburn_demo
+[1.364s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/cmake/backburn_demoConfig.cmake
+[1.370s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/cmake/backburn_demoConfig-version.cmake
+[1.375s] -- Symlinking: /home/ros2_ws/install/backburn_demo/share/backburn_demo/package.xml
+[1.407s] Listing '/home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo'...
+[1.407s] Compiling '/home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo/__init__.py'...
+[1.407s] Compiling '/home/ros2_ws/install/backburn_demo/lib/python3.11/site-packages/backburn_demo/backburn_node.py'...
+[1.411s] Invoked command in '/home/ros2_ws/build/backburn_demo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/ros2_ws/build/backburn_demo

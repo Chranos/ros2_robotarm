@@ -1,0 +1,268 @@
+[0.014s] Invoking command in '/home/ros2_ws/src/build/fairino_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/ros2_ws/src/build/fairino_msgs -- -j24 -l24
+[0.050s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.061s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.069s] [  4%] Built target ament_cmake_python_copy_fairino_msgs
+[0.171s] running egg_info
+[0.178s] writing fairino_msgs.egg-info/PKG-INFO
+[0.178s] writing dependency_links to fairino_msgs.egg-info/dependency_links.txt
+[0.178s] writing top-level names to fairino_msgs.egg-info/top_level.txt
+[0.200s] reading manifest file 'fairino_msgs.egg-info/SOURCES.txt'
+[0.201s] writing manifest file 'fairino_msgs.egg-info/SOURCES.txt'
+[0.219s] [  4%] Built target ament_cmake_python_build_fairino_msgs_egg
+[0.288s] [  4%] Built target fairino_msgs__cpp
+[0.297s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.297s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.300s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.300s] [ 12%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_generator_c.dir/rosidl_generator_c/fairino_msgs/srv/detail/remote_script_content__functions.c.o[0m
+[0.300s] [ 14%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_generator_c.dir/rosidl_generator_c/fairino_msgs/msg/detail/robot_nonrt_state__functions.c.o[0m
+[0.301s] [ 17%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_generator_c.dir/rosidl_generator_c/fairino_msgs/srv/detail/remote_cmd_interface__functions.c.o[0m
+[0.344s] [ 19%] [32m[1mLinking C shared library libfairino_msgs__rosidl_generator_c.so[0m
+[0.372s] [ 19%] Built target fairino_msgs__rosidl_generator_c
+[0.383s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[0.383s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[0.383s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[0.482s] [ 27%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fairino_msgs/srv/remote_script_content__type_support.cpp.o[0m
+[0.483s] [ 29%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fairino_msgs/msg/robot_nonrt_state__type_support.cpp.o[0m
+[0.483s] [ 31%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fairino_msgs/srv/remote_cmd_interface__type_support.cpp.o[0m
+[0.502s] [ 34%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fairino_msgs/msg/detail/robot_nonrt_state__type_support.cpp.o[0m
+[0.503s] [ 36%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fairino_msgs/srv/detail/remote_script_content__type_support.cpp.o[0m
+[0.507s] [ 38%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fairino_msgs/srv/detail/remote_cmd_interface__type_support.cpp.o[0m
+[0.517s] [ 40%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fairino_msgs/srv/detail/dds_fastrtps/remote_script_content__type_support.cpp.o[0m
+[0.518s] [ 42%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fairino_msgs/srv/detail/dds_fastrtps/remote_cmd_interface__type_support.cpp.o[0m
+[0.520s] [ 44%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fairino_msgs/msg/detail/dds_fastrtps/robot_nonrt_state__type_support.cpp.o[0m
+[0.572s] [ 46%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/fairino_msgs/srv/remote_script_content__type_support.cpp.o[0m
+[0.574s] [ 48%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/fairino_msgs/srv/remote_cmd_interface__type_support.cpp.o[0m
+[0.575s] [ 51%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/fairino_msgs/msg/robot_nonrt_state__type_support.cpp.o[0m
+[0.595s] [ 57%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fairino_msgs/msg/detail/robot_nonrt_state__type_support.c.o[0m
+[0.595s] [ 57%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fairino_msgs/srv/detail/remote_script_content__type_support.c.o[0m
+[0.595s] [ 57%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fairino_msgs/srv/detail/remote_cmd_interface__type_support.c.o[0m
+[0.605s] [ 63%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fairino_msgs/srv/detail/remote_cmd_interface__type_support_c.cpp.o[0m
+[0.605s] [ 63%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fairino_msgs/srv/detail/remote_script_content__type_support_c.cpp.o[0m
+[0.605s] [ 63%] [32mBuilding CXX object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fairino_msgs/msg/detail/robot_nonrt_state__type_support_c.cpp.o[0m
+[0.606s] [ 65%] [32m[1mLinking CXX shared library libfairino_msgs__rosidl_typesupport_c.so[0m
+[0.622s] [ 68%] [32m[1mLinking C shared library libfairino_msgs__rosidl_typesupport_introspection_c.so[0m
+[0.638s] [ 68%] Built target fairino_msgs__rosidl_typesupport_c
+[0.648s] [ 68%] Built target fairino_msgs__rosidl_typesupport_introspection_c
+[0.696s] [ 70%] [32m[1mLinking CXX shared library libfairino_msgs__rosidl_typesupport_cpp.so[0m
+[0.724s] [ 70%] Built target fairino_msgs__rosidl_typesupport_cpp
+[0.727s] [ 72%] [32m[1mLinking CXX shared library libfairino_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[0.769s] [ 74%] [32m[1mLinking CXX shared library libfairino_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[0.775s] [ 74%] Built target fairino_msgs__rosidl_typesupport_fastrtps_cpp
+[0.777s] [ 76%] [32m[1mLinking CXX shared library libfairino_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[0.815s] [ 76%] Built target fairino_msgs__rosidl_typesupport_fastrtps_c
+[0.817s] [ 76%] Built target fairino_msgs__rosidl_typesupport_introspection_cpp
+[0.837s] [ 76%] Built target fairino_msgs
+[0.853s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[1.195s] [ 78%] Built target fairino_msgs__py
+[1.213s] [ 80%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_generator_py.dir/rosidl_generator_py/fairino_msgs/msg/_robot_nonrt_state_s.c.o[0m
+[1.215s] [ 82%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_generator_py.dir/rosidl_generator_py/fairino_msgs/srv/_remote_cmd_interface_s.c.o[0m
+[1.215s] [ 85%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_generator_py.dir/rosidl_generator_py/fairino_msgs/srv/_remote_script_content_s.c.o[0m
+[1.286s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/fairino_msgs/libfairino_msgs__rosidl_generator_py.so[0m
+[1.314s] [ 87%] Built target fairino_msgs__rosidl_generator_py
+[1.335s] [ 89%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fairino_msgs/_fairino_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[1.335s] [ 91%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fairino_msgs/_fairino_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[1.335s] [ 93%] [32mBuilding C object CMakeFiles/fairino_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fairino_msgs/_fairino_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[1.393s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/fairino_msgs/fairino_msgs_s__rosidl_typesupport_c.cpython-311-x86_64-linux-gnu.so[0m
+[1.394s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/fairino_msgs/fairino_msgs_s__rosidl_typesupport_introspection_c.cpython-311-x86_64-linux-gnu.so[0m
+[1.394s] [100%] [32m[1mLinking C shared library rosidl_generator_py/fairino_msgs/fairino_msgs_s__rosidl_typesupport_fastrtps_c.cpython-311-x86_64-linux-gnu.so[0m
+[1.419s] [100%] Built target fairino_msgs__rosidl_typesupport_c__pyext
+[1.420s] [100%] Built target fairino_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.421s] [100%] Built target fairino_msgs__rosidl_typesupport_introspection_c__pyext
+[1.430s] Invoked command in '/home/ros2_ws/src/build/fairino_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/ros2_ws/src/build/fairino_msgs -- -j24 -l24
+[1.436s] Invoking command in '/home/ros2_ws/src/build/fairino_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/ros2_ws/src/build/fairino_msgs
+[1.443s] -- Install configuration: ""
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/ament_index/resource_index/rosidl_interfaces/fairino_msgs
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/robot_nonrt_state.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__type_support.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__functions.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__functions.c
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__struct.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/remote_script_content.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/remote_cmd_interface.h
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__functions.c
+[1.443s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__functions.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__type_support.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__type_support.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__struct.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__struct.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__functions.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__functions.c
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/library_path.sh
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/library_path.dsv
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_generator_c.so
+[1.444s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_generator_c.so" to ""
+[1.444s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs
+[1.444s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.444s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__rosidl_typesupport_fastrtps_c.h
+[1.444s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv
+[1.444s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__rosidl_typesupport_fastrtps_c.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__rosidl_typesupport_fastrtps_c.h
+[1.444s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_fastrtps_c.so
+[1.444s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__rosidl_typesupport_introspection_c.h
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__type_support.c
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__rosidl_typesupport_introspection_c.h
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__type_support.c
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__type_support.c
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__rosidl_typesupport_introspection_c.h
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_introspection_c.so
+[1.445s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_introspection_c.so" to ""
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_c.so
+[1.445s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_c.so" to ""
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/robot_nonrt_state.hpp
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__struct.hpp
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__builder.hpp
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__traits.hpp
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__type_support.hpp
+[1.445s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/remote_cmd_interface.hpp
+[1.445s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/remote_script_content.hpp
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__type_support.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__traits.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__struct.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__builder.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__struct.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__type_support.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__traits.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__builder.hpp
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/dds_fastrtps
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__rosidl_typesupport_fastrtps_cpp.hpp
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__rosidl_typesupport_fastrtps_cpp.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/dds_fastrtps
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__rosidl_typesupport_fastrtps_cpp.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.446s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__rosidl_typesupport_introspection_cpp.hpp
+[1.446s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/msg/detail/robot_nonrt_state__type_support.cpp
+[1.446s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv
+[1.447s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__type_support.cpp
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_cmd_interface__rosidl_typesupport_introspection_cpp.hpp
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__rosidl_typesupport_introspection_cpp.hpp
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/include/fairino_msgs/fairino_msgs/srv/detail/remote_script_content__type_support.cpp
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_introspection_cpp.so
+[1.447s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_cpp.so
+[1.447s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_typesupport_cpp.so" to ""
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/pythonpath.sh
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/pythonpath.dsv
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs-0.0.0-py3.11.egg-info
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs-0.0.0-py3.11.egg-info/PKG-INFO
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs-0.0.0-py3.11.egg-info/dependency_links.txt
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs-0.0.0-py3.11.egg-info/SOURCES.txt
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs-0.0.0-py3.11.egg-info/top_level.txt
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/_fairino_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg
+[1.447s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg/_robot_nonrt_state_s.c
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg/_robot_nonrt_state.py
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg/__init__.py
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/_fairino_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/_fairino_msgs_s.ep.rosidl_typesupport_c.c
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/_remote_cmd_interface.py
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/_remote_script_content.py
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/_remote_cmd_interface_s.c
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/_remote_script_content_s.c
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/__init__.py
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_c.cpython-311-x86_64-linux-gnu.so
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/libfairino_msgs__rosidl_generator_py.so
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_introspection_c.cpython-311-x86_64-linux-gnu.so
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/__init__.py
+[1.448s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_fastrtps_c.cpython-311-x86_64-linux-gnu.so
+[1.474s] Listing '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs'...
+[1.474s] Compiling '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/__init__.py'...
+[1.474s] Listing '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg'...
+[1.474s] Compiling '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg/__init__.py'...
+[1.474s] Compiling '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/msg/_robot_nonrt_state.py'...
+[1.474s] Listing '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv'...
+[1.474s] Compiling '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/__init__.py'...
+[1.474s] Compiling '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/_remote_cmd_interface.py'...
+[1.474s] Compiling '/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/srv/_remote_script_content.py'...
+[1.476s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_fastrtps_c.cpython-311-x86_64-linux-gnu.so
+[1.476s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_fastrtps_c.cpython-311-x86_64-linux-gnu.so" to ""
+[1.476s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_introspection_c.cpython-311-x86_64-linux-gnu.so
+[1.477s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_introspection_c.cpython-311-x86_64-linux-gnu.so" to ""
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_c.cpython-311-x86_64-linux-gnu.so
+[1.477s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/python3.11/site-packages/fairino_msgs/fairino_msgs_s__rosidl_typesupport_c.cpython-311-x86_64-linux-gnu.so" to ""
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_generator_py.so
+[1.477s] -- Set runtime path of "/home/ros2_ws/src/install/fairino_msgs/lib/libfairino_msgs__rosidl_generator_py.so" to ""
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteCmdInterface.idl
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteScriptContent.idl
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/msg/RobotNonrtState.idl
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteCmdInterface.srv
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteCmdInterface_Request.msg
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteCmdInterface_Response.msg
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteScriptContent.srv
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteScriptContent_Request.msg
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/srv/RemoteScriptContent_Response.msg
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/msg/RobotNonrtState.msg
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/ament_index/resource_index/package_run_dependencies/fairino_msgs
+[1.477s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/ament_index/resource_index/parent_prefix_path/fairino_msgs
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/ament_prefix_path.sh
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/ament_prefix_path.dsv
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/path.sh
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/environment/path.dsv
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/local_setup.bash
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/local_setup.sh
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/local_setup.zsh
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/local_setup.dsv
+[1.478s] -- Up-to-date: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/package.dsv
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/ament_index/resource_index/packages/fairino_msgs
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_generator_cExport.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_cExport.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_generator_cppExport.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.478s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_cppExport.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_generator_pyExport.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/export_fairino_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/rosidl_cmake-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgsConfig.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/cmake/fairino_msgsConfig-version.cmake
+[1.479s] -- Installing: /home/ros2_ws/src/install/fairino_msgs/share/fairino_msgs/package.xml
+[1.481s] Invoked command in '/home/ros2_ws/src/build/fairino_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2_control_ws/install/rqt_joint_trajectory_controller:/home/ros2_control_ws/install/rqt_controller_manager:/home/ros2_control_ws/install/ros2controlcli:/home/ros2_control_ws/install/ros2_controllers_test_nodes:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/ros2_ws/src/build/fairino_msgs

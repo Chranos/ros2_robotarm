@@ -1,0 +1,1 @@
+/home/ros2_ws/src/build/fairino_msgs/rosidl_cmake/srv/RemoteCmdInterface_Request.msg
